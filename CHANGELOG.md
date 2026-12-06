@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-06 (official store badges)
+
+- Download links now use the standard store artwork: Google's "Get it on Google Play" badge (`assets/badge-google-play.png`, from play.google.com/intl/en_us/badges) and Apple's "Download on the App Store" badge (`assets/badge-app-store.svg`, from Apple's marketing tools), in the header, the home page hero and the footer of every page. They replace the hand-made black badges and the amber "Get the app" header button. Both badges are shown at the same visible height (Google's PNG has built-in clear space, cropped with negative margins in `style.css`); the header uses 36 px (32 px on phones), hero and footer 52 px.
+- The App Store badge still links to the TestFlight beta (the app is not on the App Store yet) and has `aria-label="Join the Abgin iPhone beta on TestFlight"`. After the iOS release, point it at the App Store page and change the label.
+- Not checked in a browser: the local preview server was not allowed in this session. Please look at the header on a phone-width screen.
+
 ## 2026-11-25 (the new graphics)
 
 - All pictures show the new look: the girl and the boy (faces drawn after reference photos) and the raised game buttons. New `assets/screen-home|play|chapters|daily|help.jpg` (590 × 1282) from fresh iPhone captures; new `assets/gameplay.mp4` (Still water 1 solved in 11 swipes, 29 s, 300 KB, the walking at real speed with idle gaps cut) and `gameplay-poster.jpg`; new `assets/og-image.png` (1200 × 630, the share image) from the App Store header.
