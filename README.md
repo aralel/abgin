@@ -30,9 +30,8 @@ in `Abgin/Screens/LegalView.swift`.
    `index.html` hero and links in the "Which devices" answers on both pages. If Play Games is turned on later, add a Play
    Games section to `privacy.html` (as in the in-app text, `android/app/src/main/res/values/legal.xml`).
 4. Store links appear in four places: the official badges in the header of every page, the hero badges in `index.html`, the footer badges on every page, and `iPhoneUrl` /
-   `playStoreUrl` in `site.js` (install prompt). After the iOS release, change all of them and the prompt text.
-5. After iOS release: replace the TestFlight button (`index.html` hero, public beta link https://testflight.apple.com/join/DgAMh4zm; also in the FAQ on both pages) and "Coming soon to the App Store" with a link to the app on the existing official App Store badge (`assets/badge-app-store.svg`, already in use), and add the
-   `apple-itunes-app` meta tag.
+   `playStoreUrl` in `site.js` (install prompt).
+5. Done (9 December 2026): the iOS app is on the App Store (https://apps.apple.com/us/app/abgin/id6836425203); the badges, install prompt and `apple-itunes-app` meta tag point there. `privacy.html` still has a TestFlight beta section: remove it when the beta ends.
 
 ## Deploying
 

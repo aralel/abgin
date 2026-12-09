@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-09 (App Store release)
+
+- Abgin is on the App Store (https://apps.apple.com/us/app/abgin/id6836425203). The App Store badge in the header, hero and footer of every page, the install prompt on iPhones ("Free on the App Store", Install) and `iPhoneUrl` in `site.js` now link there instead of TestFlight. Added `<meta name="apple-itunes-app" content="app-id=6836425203">` to `index.html` (Safari's app banner).
+- Texts: "Coming soon to the App Store" and the TestFlight sentence in the hero note are gone; the FAQ "Can I play it on iPhone before release?" (home page and FAQ) became "Is Abgin on iPhone?" with the App Store link.
+- Not changed: `privacy.html` still has the "Beta testing (TestFlight)" section, since a beta may still run; remove it when the beta ends (and keep it in step with the in-app Legal screen).
+
 ## 2026-12-06 (official store badges)
 
 - Download links now use the standard store artwork: Google's "Get it on Google Play" badge (`assets/badge-google-play.png`, from play.google.com/intl/en_us/badges) and Apple's "Download on the App Store" badge (`assets/badge-app-store.svg`, from Apple's marketing tools), in the header, the home page hero and the footer of every page. They replace the hand-made black badges and the amber "Get the app" header button. Both badges are shown at the same visible height (Google's PNG has built-in clear space, cropped with negative margins in `style.css`); the header uses 36 px (32 px on phones), hero and footer 52 px.

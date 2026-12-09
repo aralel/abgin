@@ -17,8 +17,7 @@
   if (reduce && reduce.addEventListener) reduce.addEventListener("change", applyReducedMotion);
 
   var playStoreUrl = "https://play.google.com/store/apps/details?id=com.aralel.abgin";
-  // After the iOS release, use the App Store URL here and change the prompt text below.
-  var iPhoneUrl = "https://testflight.apple.com/join/DgAMh4zm";
+  var iPhoneUrl = "https://apps.apple.com/us/app/abgin/id6836425203";
   var userAgent = navigator.userAgent || "";
   var isAndroid = /Android/i.test(userAgent);
   var isIPhone = /iPhone|iPod/.test(userAgent);
@@ -45,12 +44,12 @@
   prompt.innerHTML =
     '<img src="assets/icon-512.png" alt="" width="48" height="48">' +
     '<div class="install-prompt-text"><strong>Play Abgin on your phone</strong><span>' +
-    (isAndroid ? "Free on Google Play" : "Free iPhone beta on TestFlight") + "</span></div>" +
+    (isAndroid ? "Free on Google Play" : "Free on the App Store") + "</span></div>" +
     '<a class="header-cta" target="_blank" rel="noopener noreferrer"></a>' +
     '<button type="button" class="install-prompt-close" aria-label="Close">×</button>';
   var installLink = prompt.querySelector("a");
   installLink.href = storeUrl;
-  installLink.textContent = isAndroid ? "Install" : "Join beta";
+  installLink.textContent = "Install";
 
   function closePrompt() {
     prompt.remove();
